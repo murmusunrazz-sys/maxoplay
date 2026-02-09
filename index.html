@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Media Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎬 My Video & Music Player</h2>
+
+<input type="file" id="fileInput" accept="video/*,audio/*">
+
+<div class="player">
+    <video id="videoPlayer" controls></video>
+    <audio id="audioPlayer" controls></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MX Style Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">MX Player</div>
+
+<label class="upload-btn">
+    + Select Video / Song
+    <input type="file" id="fileInput" accept="video/*,audio/*">
+</label>
+
+<div class="player-box">
+    <video id="video" controls></video>
+    <audio id="audio" controls></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MX Folder Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">MX Player</div>
+
+<label class="folder-btn">
+    📂 Select Video Folder
+    <input type="file" id="folderInput" webkitdirectory multiple>
+</label>
+
+<div class="container">
+    <div class="list" id="videoList"></div>
+
+    <div class="player">
+        <video id="videoPlayer" controls></video>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MX Folder Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">MX Player</div>
+
+<label class="folder-btn">
+    📂 Select Video Folder
+    <input type="file" id="folderInput" webkitdirectory multiple>
+</label>
+
+<div class="controls">
+    <button onclick="prevVideo()">⏮ Prev</button>
+    <button onclick="nextVideo()">Next ⏭</button>
+</div>
+
+<div class="container">
+    <div class="list" id="videoList"></div>
+    <div class="player">
+        <video id="videoPlayer" controls></video>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
